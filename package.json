@@ -1,0 +1,25 @@
+{
+	"name": "chess-discord-bot",
+	"version": "0.0.0",
+	"private": true,
+	"scripts": {
+		"deploy": "wrangler deploy",
+		"dev": "wrangler dev",
+		"start": "wrangler dev",
+		"test": "vitest",
+		"cf-typegen": "wrangler types",
+		"register-commands": "node scripts/register-commands.js"
+	},
+	"devDependencies": {
+		"@cloudflare/vitest-pool-workers": "^0.12.4",
+		"@cloudflare/workers-types": "^4.20260131.0",
+		"@types/node": "^25.1.0",
+		"typescript": "^5.5.2",
+		"vitest": "~3.2.0",
+		"wrangler": "^4.61.1"
+	},
+	"dependencies": {
+		"chess.js": "^1.4.0",
+		"discord-interactions": "^4.4.0"
+	}
+}
